@@ -51,9 +51,9 @@ public class CalculatorWindow {
             double num2 = Double.parseDouble(num2Field.getText());
             double result = 0;
             switch (operator) {
-                case "+": result = num1 + num2;
-                case "-": result = num1 - num2;
-                case "*": result = num1 * num2;
+                case "+": result = num1 + num2; break;
+                case "-": result = num1 - num2; break;
+                case "*": result = num1 * num2; break;
                 case "/": if (num2 == 0) { resultLabel.setText("Error: Div by zero"); return; } result = num1 / num2; break;
             }
             resultLabel.setText(String.format("Result: %.4f", result));
